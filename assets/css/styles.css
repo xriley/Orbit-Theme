@@ -88,6 +88,15 @@ p {
   margin-top: 0;
   margin-bottom: 0;
 }
+.sidebar-wrapper .tagline-sub {
+  color: rgba(255, 255, 255, 0.5);
+  font-size: 12px;
+  font-weight: 400;
+  letter-spacing: 0.04em;
+  margin-top: 6px;
+  margin-bottom: 0;
+  text-transform: uppercase;
+}
 .sidebar-wrapper .profile {
   margin-bottom: 15px;
 }
